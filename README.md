@@ -119,16 +119,16 @@ Abra o endereço mostrado no terminal (normalmente `http://localhost:8000`), esc
 Conversa com o agente ao lado do quadro do Trello.
 
 ### Criando uma tarefa
-![Criando uma tarefa](prints/01-criar-tarefa.png)
+![Criando uma tarefa](imagens/01-criar-tarefa.png)
 
 ### Mudando o status
-![Mudando o status](prints/02-mudar-status.png)
+![Mudando o status](imagens/02-mudar-status.png)
 
 ### Listando as tarefas
-![Listando as tarefas](prints/03-listar-tarefas.png)
+![Listando as tarefas](imagens/03-listar-tarefas.jpeg)
 
 ### Arquivando uma tarefa (melhoria)
-![Arquivando uma tarefa](prints/04-arquivar-tarefa.png)
+![Arquivando uma tarefa](imagens/04-arquivar-tarefa.png)
 
 ## Segurança
 
